@@ -3,3 +3,7 @@ header { padding: 1rem 2rem; background: #2b2118; color: #faf7f2; }
 main { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; padding: 2rem; }
 .card { background: #fff; border-radius: 12px; padding: 1rem; box-shadow: 0 1px 3px #0002; }
 .card .price { font-weight: 600; }
+.card button { margin-top: .5rem; padding: .4rem .9rem; border: 0; border-radius: 8px; background: #6f4e37; color: #fff; font: inherit; cursor: pointer; }
+.card button:hover { background: #5a3f2d; }
+main { padding-bottom: 5rem; }
+.resumen { position: fixed; inset: auto 0 0 0; display: flex; justify-content: space-between; align-items: center; padding: .8rem 2rem; background: #2b2118; color: #faf7f2; box-shadow: 0 -2px 6px #0003; }

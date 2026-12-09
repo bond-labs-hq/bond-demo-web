@@ -1,0 +1,12 @@
+{
+  "name": "bond-demo-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web de la tienda de café de demo de bond-orchestrator",
+  "type": "module",
+  "scripts": {
+    "start": "npx -y serve -l 5173 .",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}
